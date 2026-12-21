@@ -1,0 +1,2 @@
+../Drivers/CMSIS/Include/core_cm4.h:1938:34:void __NVIC_SystemReset()	1
+../Core/Src/crash_dump.cpp:6:17:void HardFault_Handler_C(uint32_t*)	0
