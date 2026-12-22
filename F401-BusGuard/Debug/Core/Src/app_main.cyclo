@@ -5,13 +5,18 @@
 ../Core/Inc/bus_guard_fsm.hpp:24:11:uint32_t BusGuardFsm::transitions() const	1
 ../Core/Inc/bus_guard_fsm.hpp:27:7:bool BusGuardFsm::dispatch(GuardEvent)	3
 ../Core/Inc/bus_guard_fsm.hpp:39:20:static GuardState BusGuardFsm::next_state(GuardState, GuardEvent)	17
-../Core/Src/app_main.cpp:29:13:bool dispatch_fsm(GuardEvent, uint32_t&)	1
-../Core/Src/app_main.cpp:40:20:const char* state_name(GuardState)	7
-../Core/Src/app_main.cpp:52:17:void HAL_UART_RxCpltCallback(UART_HandleTypeDef*)	4
-../Core/Src/app_main.cpp:67:13:void send_str(const char*)	1
-../Core/Src/app_main.cpp:73:13:void handle_line(const char*)	9
-../Core/Src/app_main.cpp:103:13:void cli_task(void*)	6
-../Core/Src/app_main.cpp:129:13:void supervisor_task(void*)	1
-../Core/Src/app_main.cpp:138:6:void app_main()	1
+C:\ST\STM32CubeIDE_2.3.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\tools\bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include/c++/14.3.1/bits/atomic_base.h:109:3:constexpr std::memory_order std::operator&(memory_order, __memory_order_modifier)	1
+C:\ST\STM32CubeIDE_2.3.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\tools\bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include/c++/14.3.1/atomic:108:5:void std::atomic<bool>::store(bool, std::memory_order)	7
+C:\ST\STM32CubeIDE_2.3.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\tools\bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include/c++/14.3.1/atomic:124:5:bool std::atomic<bool>::exchange(bool, std::memory_order)	1
+../Core/Src/app_main.cpp:49:20:const char* state_name(GuardState)	7
+../Core/Src/app_main.cpp:67:13:bool dispatch_fsm(GuardEvent, uint32_t&)	1
+../Core/Src/app_main.cpp:78:13:void bus_engine_task(void*)	27
+../Core/Src/app_main.cpp:174:17:void HAL_UART_RxCpltCallback(UART_HandleTypeDef*)	4
+../Core/Src/app_main.cpp:187:13:void send_str(const char*)	1
+../Core/Src/app_main.cpp:192:13:void handle_line(const char*)	10
+../Core/Src/app_main.cpp:237:13:void handle_binary_frame(const uint8_t*)	5
+../Core/Src/app_main.cpp:276:13:void cli_task(void*)	12
+../Core/Src/app_main.cpp:318:13:void supervisor_task(void*)	1
+../Core/Src/app_main.cpp:327:6:void app_main()	1
 ../Core/Inc/ring_buffer.hpp:9:7:bool SpscRingBuffer<Capacity>::push_from_isr(uint8_t) [with unsigned int Capacity = 256]	2
 ../Core/Inc/ring_buffer.hpp:19:7:bool SpscRingBuffer<Capacity>::pop(uint8_t&) [with unsigned int Capacity = 256]	2

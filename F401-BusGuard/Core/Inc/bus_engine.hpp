@@ -9,6 +9,6 @@ struct BusStats {
 	uint32_t last_spi_us = 0;
 };
 uint16_t crc16_ccitt(const uint8_t *data, size_t len);
-bool spi_loopback_neck(uint8_t* tx, uint8_t*rx, size_t len, BusStats& stats);
+bool spi_loopback_check(uint8_t* tx, uint8_t*rx, size_t len, BusStats& stats);
 bool i2c_probe_with_recovery(uint8_t dev_addr_7bit, uint8_t retries, BusStats& stats);
 

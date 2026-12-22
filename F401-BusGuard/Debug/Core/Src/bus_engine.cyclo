@@ -1,0 +1,8 @@
+../Core/Inc/cycle_counter.hpp:11:18:static uint32_t CycleCounter::now()	1
+../Core/Inc/cycle_counter.hpp:14:18:static uint32_t CycleCounter::elapsed_us(uint32_t, uint32_t)	1
+../Core/Src/bus_engine.cpp:12:17:void HAL_SPI_TxRxCpltCallback(SPI_HandleTypeDef*)	4
+../Core/Src/bus_engine.cpp:20:17:void HAL_I2C_MasterTxCpltCallback(I2C_HandleTypeDef*)	4
+../Core/Src/bus_engine.cpp:29:17:void HAL_I2C_ErrorCallback(I2C_HandleTypeDef*)	4
+../Core/Src/bus_engine.cpp:38:10:uint16_t crc16_ccitt(const uint8_t*, size_t)	4
+../Core/Src/bus_engine.cpp:51:6:bool spi_loopback_check(uint8_t*, uint8_t*, size_t, BusStats&)	6
+../Core/Src/bus_engine.cpp:91:6:bool i2c_probe_with_recovery(uint8_t, uint8_t, BusStats&)	6

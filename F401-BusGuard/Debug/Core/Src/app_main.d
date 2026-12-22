@@ -43,7 +43,10 @@ Core/Src/app_main.o: ../Core/Src/app_main.cpp ../Core/Inc/app_main.hpp \
  ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h \
  ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h \
  ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h \
- ../Core/Inc/cycle_counter.hpp ../Core/Inc/bus_guard_fsm.hpp
+ ../Core/Inc/cycle_counter.hpp ../Core/Inc/bus_guard_fsm.hpp \
+ ../Core/Inc/bus_engine.hpp \
+ ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h \
+ ../Core/Inc/replay_proto.hpp ../Core/Inc/i2c.h ../Core/Inc/main.h
 ../Core/Inc/app_main.hpp:
 ../Core/Inc/ring_buffer.hpp:
 ../Core/Inc/main.h:
@@ -92,3 +95,8 @@ Core/Src/app_main.o: ../Core/Src/app_main.cpp ../Core/Inc/app_main.hpp \
 ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h:
 ../Core/Inc/cycle_counter.hpp:
 ../Core/Inc/bus_guard_fsm.hpp:
+../Core/Inc/bus_engine.hpp:
+../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h:
+../Core/Inc/replay_proto.hpp:
+../Core/Inc/i2c.h:
+../Core/Inc/main.h:
