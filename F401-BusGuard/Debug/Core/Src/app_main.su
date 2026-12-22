@@ -1,1 +1,17 @@
-../Core/Src/app_main.cpp:5:6:void app_main()	40	static
+../Core/Inc/cycle_counter.hpp:6:14:static void CycleCounter::init()	4	static
+../Core/Inc/cycle_counter.hpp:11:18:static uint32_t CycleCounter::now()	4	static
+../Core/Inc/cycle_counter.hpp:14:18:static uint32_t CycleCounter::elapsed_us(uint32_t, uint32_t)	24	static
+../Core/Inc/bus_guard_fsm.hpp:21:13:GuardState BusGuardFsm::state() const	16	static
+../Core/Inc/bus_guard_fsm.hpp:24:11:uint32_t BusGuardFsm::transitions() const	16	static
+../Core/Inc/bus_guard_fsm.hpp:27:7:bool BusGuardFsm::dispatch(GuardEvent)	24	static
+../Core/Inc/bus_guard_fsm.hpp:39:20:static GuardState BusGuardFsm::next_state(GuardState, GuardEvent)	16	static
+../Core/Src/app_main.cpp:29:13:bool dispatch_fsm(GuardEvent, uint32_t&)	32	static
+../Core/Src/app_main.cpp:40:20:const char* state_name(GuardState)	16	static
+../Core/Src/app_main.cpp:52:17:void HAL_UART_RxCpltCallback(UART_HandleTypeDef*)	24	static,ignoring_inline_asm
+../Core/Src/app_main.cpp:67:13:void send_str(const char*)	16	static
+../Core/Src/app_main.cpp:73:13:void handle_line(const char*)	136	static
+../Core/Src/app_main.cpp:103:13:void cli_task(void*)	88	static
+../Core/Src/app_main.cpp:129:13:void supervisor_task(void*)	24	static
+../Core/Src/app_main.cpp:138:6:void app_main()	32	static
+../Core/Inc/ring_buffer.hpp:9:7:bool SpscRingBuffer<Capacity>::push_from_isr(uint8_t) [with unsigned int Capacity = 256]	24	static
+../Core/Inc/ring_buffer.hpp:19:7:bool SpscRingBuffer<Capacity>::pop(uint8_t&) [with unsigned int Capacity = 256]	16	static
